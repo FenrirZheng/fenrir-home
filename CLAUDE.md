@@ -76,7 +76,7 @@ Each inner repo's own `.gitignore` handles its build artefacts — don't duplica
 
 `.claude/` (i.e. `~/.claude/`) is an independent git repo (remote: `FenrirZheng/claude-for-fenrir`; see [`GITS.org`](GITS.org)). The parent dotfiles repo does NOT track it.
 
-Tool/skill-internal guidance belongs in `.claude/`'s own docs (its `CLAUDE.md`, per-skill `SKILL.md`), not this file. **Hooks**: inventoried in the [Active hooks section of global `CLAUDE.md`](.claude/CLAUDE.md#active-hooks-claudehooks); wired in [`settings.json`](.claude/settings.json).
+Tool/skill-internal guidance belongs in `.claude/`'s own docs (its `CLAUDE.md`, per-skill `SKILL.md`), not this file. **Hooks**: inventoried in [`.claude/hooks/README.md`](.claude/hooks/README.md); wired in [`settings.json`](.claude/settings.json).
 
 ## `.config/`: tracked by the dotfiles repo
 
